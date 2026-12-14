@@ -2,7 +2,7 @@
   "provider": "football-data.org",
   "competition": "WC",
   "season": 2026,
-  "generatedAt": "2026-12-13T23:57:53.910Z",
+  "generatedAt": "2026-12-14T12:49:58.038Z",
   "matches": [
     {
       "area": {
@@ -462,7 +462,7 @@
           "id": 190017,
           "name": "Mustapha Ghorbal",
           "type": "REFEREE",
-          "nationality": null
+          "nationality": "Algeria"
         }
       ]
     },
@@ -3880,7 +3880,7 @@
           "id": 190017,
           "name": "Mustapha Ghorbal",
           "type": "REFEREE",
-          "nationality": null
+          "nationality": "Algeria"
         }
       ]
     },
@@ -6623,7 +6623,7 @@
       "matchday": null,
       "stage": "QUARTER_FINALS",
       "group": null,
-      "lastUpdated": "2026-08-02T20:20:11Z",
+      "lastUpdated": "2026-12-14T10:37:36Z",
       "homeTeam": {
         "id": 762,
         "name": "Argentina",
