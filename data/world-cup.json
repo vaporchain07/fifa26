@@ -2,7 +2,7 @@
   "provider": "football-data.org",
   "competition": "WC",
   "season": 2026,
-  "generatedAt": "2026-12-14T12:49:58.038Z",
+  "generatedAt": "2026-12-15T10:28:32.179Z",
   "matches": [
     {
       "area": {
@@ -6623,7 +6623,7 @@
       "matchday": null,
       "stage": "QUARTER_FINALS",
       "group": null,
-      "lastUpdated": "2026-12-14T10:37:36Z",
+      "lastUpdated": "2026-08-02T20:20:11Z",
       "homeTeam": {
         "id": 762,
         "name": "Argentina",
